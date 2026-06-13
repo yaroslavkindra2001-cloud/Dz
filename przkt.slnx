@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="przkt/przkt.vcxproj" Id="504bb07a-f3b8-4241-a4bc-f8cb1ffb07fd" />
+</Solution>
